@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://nvqemtlakp44"
-path="res://.godot/imported/sci_fi_weapon_gameready_gun_rifle_9.png-7f5ad9735879420d6b6bf6cc439c5373.ctex"
+path.s3tc="res://.godot/imported/sci_fi_weapon_gameready_gun_rifle_9.png-7f5ad9735879420d6b6bf6cc439c5373.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "ad52408cf379d3fd2fe855cfa69cb8a6"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/gun/sci_fi_weapon_gameready_gun_rifle_9.png"
-dest_files=["res://.godot/imported/sci_fi_weapon_gameready_gun_rifle_9.png-7f5ad9735879420d6b6bf6cc439c5373.ctex"]
+dest_files=["res://.godot/imported/sci_fi_weapon_gameready_gun_rifle_9.png-7f5ad9735879420d6b6bf6cc439c5373.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
@@ -40,4 +41,4 @@ process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
-detect_3d/compress_to=1
+detect_3d/compress_to=0
